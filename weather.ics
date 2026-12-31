@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weather Calendar//Open Meteo//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weather - Ekaterinburg
+X-WR-TIMEZONE:Asia/Yekaterinburg
+BEGIN:VEVENT
+UID:1b596545d96c9fbb8fb735a9538a3931f62511069a90a8fc9cf597c2f545d88d@weather-calendar
+DTSTAMP:20261231T164640Z
+LAST-MODIFIED:20261231T164640Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Weather - Ekaterinburg
+DESCRIPTION:Location: Ekaterinburg\nDate: 2026-12-31\nConditions: ⛅ Partly cloudy\nMinimum temperature: -14.7 °C\nMaximum temperature: -10.2 °C\nPrecipitation: 0.0 mm\nRain probability: 0%\nMaximum wind speed: 7.4 km/h\nSource: Open-Meteo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5a67ca59e8c03a67ba24e1f397c37c69a30edcf9c8b3aeef4f0799cba1baa21a@weather-calendar
+DTSTAMP:20261231T164640Z
+LAST-MODIFIED:20261231T164640Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Weather - Ekaterinburg
+DESCRIPTION:Location: Ekaterinburg\nDate: 2027-01-01\nConditions: ☀️ Clear sky\nMinimum temperature: -17.8 °C\nMaximum temperature: -14.7 °C\nPrecipitation: 0.0 mm\nRain probability: 0%\nMaximum wind speed: 4.3 km/h\nSource: Open-Meteo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8ac2f7631fa267059c0e777250b51eb8fe035f723185e24ed65472aa4d6c9449@weather-calendar
+DTSTAMP:20261231T164640Z
+LAST-MODIFIED:20261231T164640Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Weather - Ekaterinburg
+DESCRIPTION:Location: Ekaterinburg\nDate: 2027-01-02\nConditions: ☀️ Clear sky\nMinimum temperature: -17.9 °C\nMaximum temperature: -14.9 °C\nPrecipitation: 0.0 mm\nRain probability: 0%\nMaximum wind speed: 4.1 km/h\nSource: Open-Meteo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96eff05df44bde46cd6b84251b4f0c9c2c31ec062a4cc80d164516fd6cb0dff6@weather-calendar
+DTSTAMP:20261231T164640Z
+LAST-MODIFIED:20261231T164640Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Weather - Ekaterinburg
+DESCRIPTION:Location: Ekaterinburg\nDate: 2027-01-03\nConditions: ☀️ Clear sky\nMinimum temperature: -18.4 °C\nMaximum temperature: -15.3 °C\nPrecipitation: 0.0 mm\nRain probability: 0%\nMaximum wind speed: 4.1 km/h\nSource: Open-Meteo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f7fd2953830afb4155195b584a1e7504e8da273299ed489ac610996eae01c445@weather-calendar
+DTSTAMP:20261231T164640Z
+LAST-MODIFIED:20261231T164640Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Weather - Ekaterinburg
+DESCRIPTION:Location: Ekaterinburg\nDate: 2027-01-04\nConditions: 🌤️ Mainly clear\nMinimum temperature: -15.3 °C\nMaximum temperature: -11.0 °C\nPrecipitation: 0.0 mm\nRain probability: 0%\nMaximum wind speed: 3.3 km/h\nSource: Open-Meteo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16926413bf7a86b8afa9cecd87fd75dcf674721e7b1bd767564ca879cdda7d67@weather-calendar
+DTSTAMP:20261231T164640Z
+LAST-MODIFIED:20261231T164640Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Weather - Ekaterinburg
+DESCRIPTION:Location: Ekaterinburg\nDate: 2027-01-05\nConditions: ☁️ Overcast\nMinimum temperature: -12.9 °C\nMaximum temperature: -8.3 °C\nPrecipitation: 0.0 mm\nRain probability: 21%\nMaximum wind speed: 5.7 km/h\nSource: Open-Meteo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ec93d0c59516ed7ed0d28116c13c9c418e88a3900a66e213bb247d74dc6ca35@weather-calendar
+DTSTAMP:20261231T164640Z
+LAST-MODIFIED:20261231T164640Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Weather - Ekaterinburg
+DESCRIPTION:Location: Ekaterinburg\nDate: 2027-01-06\nConditions: ☁️ Overcast\nMinimum temperature: -12.3 °C\nMaximum temperature: -8.5 °C\nPrecipitation: 0.0 mm\nRain probability: 9%\nMaximum wind speed: 8.8 km/h\nSource: Open-Meteo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
