@@ -47,17 +47,21 @@ Weather information is retrieved from the Open-Meteo Weather Forecast API.
 
 The script requests the following daily parameters:
 
-Weather condition (WMO weather code).
+- Weather condition (WMO weather code).
 
-Minimum temperature (°C).
+- Minimum temperature (°C).
 
-Maximum temperature (°C).
+- Maximum temperature (°C).
 
-Total precipitation (mm).
+- Minimum relative humidity (%).
 
-Maximum precipitation probability (%).
+- Maximum relative humidity (%).
 
-Maximum wind speed (km/h).
+- Total precipitation (mm).
+
+- Maximum precipitation probability (%).
+
+- Maximum wind speed (km/h).
 
 Configuration:
 
