@@ -140,8 +140,7 @@ Instructions:
 5) Enter the public URL of the weather.ics file.
 
 The URL follows this format:
-
-https://raw.githubusercontent.com/Sadek96RUS/weather-calendar/main/weather.ics
+https://raw.githubusercontent.com/Sadek96RUS/Weather_Calendar/refs/heads/main/weather.ics
 
 Thunderbird can periodically retrieve the updated calendar from GitHub.
 
