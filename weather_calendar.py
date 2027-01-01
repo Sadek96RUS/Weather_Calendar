@@ -74,8 +74,11 @@ def get_weather():
             "temperature_2m_min,"
             "precipitation_sum,"
             "precipitation_probability_max,"
-            "wind_speed_10m_max"
+            "wind_speed_10m_max,"
+            "relative_humidity_2m_min,"
+            "relative_humidity_2m_max"
         ),
+        
         "forecast_days": FORECAST_DAYS,
         "timezone": TIMEZONE,
         "temperature_unit": "celsius",
@@ -174,6 +177,8 @@ def generate_calendar(weather):
         probability = daily["precipitation_probability_max"][i]
 
         wind = daily["wind_speed_10m_max"][i]
+        humidity_min = daily["relative_humidity_2m_min"][i]
+        humidity_max = daily["relative_humidity_2m_max"][i]
 
         description = (
             f"Location: {LOCATION_NAME}\n"
@@ -181,12 +186,13 @@ def generate_calendar(weather):
             f"Conditions: {condition}\n"
             f"Minimum temperature: {minimum} °C\n"
             f"Maximum temperature: {maximum} °C\n"
+            f"Minimum humidity: {humidity_min}%\n"
+            f"Maximum humidity: {humidity_max}%\n"
             f"Precipitation: {precipitation} mm\n"
             f"Rain probability: {probability}%\n"
             f"Maximum wind speed: {wind} km/h\n"
             f"Source: Open-Meteo"
         )
-
         # Stable UID: Thunderbird can recognize
         # an updated event instead of creating duplicates.
 
